@@ -4,3 +4,4 @@ werkzeug
 psutil
 requests 
 cryptography
+gunicorn
